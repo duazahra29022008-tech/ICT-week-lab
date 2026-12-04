@@ -1,5 +1,4 @@
 # ICT-week-lab
-ICT weekly lab assignment
 About Me
 
 My name is Dua Zahra. I am a student and I am interested in learning new technologies and improving my computer skills.
