@@ -13,3 +13,4 @@ My Learning Goals
 - Learn how to create and manage repositories.
 - Improve my knowledge of information and communication technology.
 I am using GitHub to complete my ICT Weekly Lab assignment and learn how to track changes in files.
+This is my first branch. I am learning how to create branches and pull requests using GitHub.
